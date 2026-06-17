@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Retrato de Texto</title>
+    <style>
+        body {
+            background-color: #000; /* Fondo negro para que resalte */
+            margin: 0;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        p {
+            font-family: sans-serif;
+            font-weight: 900; /* Letra muy gruesa para que se note la foto */
+            font-size: 14px;
+            line-height: 1.2;
+            text-align: justify;
+            
+            /* AQUÍ ESTÁ LA MAGIA */
+            background-image: url('tu-foto.jpg'); /* La foto del retrato */
+            background-size: cover;
+            background-position: center;
+            
+            /* Esto corta la imagen para que solo viva dentro de las letras */
+            -webkit-background-clip: text;
+            background-clip: text;
+            
+            /* Hace que el color original del texto sea transparente */
+            -webkit-text-fill-color: transparent; 
+        }
+    </style>
+</head>
+<body>
+
+    <p>
+        Aquí pegas un texto ENORME. Puede ser la letra de una canción, 
+        un poema o simplemente la misma palabra repetida miles de veces 
+        hasta llenar toda la pantalla... (repite esto muchas veces)
+    </p>
+
+</body>
+</html>
